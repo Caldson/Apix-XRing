@@ -15,12 +15,6 @@
       "id": "015293ece76d49688114315f25f87583"
     }
   ],
-  "migrations": [
-    {
-      "tag": "v2",
-      "deleted_classes": ["MyDurableObject"]
-    }
-  ],
   "observability": {
     "enabled": true
   },
