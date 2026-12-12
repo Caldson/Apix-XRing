@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "apix-xring-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-03",
+  "routes": [
+    {
+      "pattern": "apix.caldson.us.ci/api/*",
+      "zone_name": "caldson.us.ci"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "kv",
+      "id": "015293ece76d49688114315f25f87583"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "upload_source_maps": true
+}
